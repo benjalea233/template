@@ -1,0 +1,156 @@
+/* =====================================
+   ECO PILGUA - PERSONALIZACIÓN TEMPLATE
+===================================== */
+
+body {
+  background-color: #cceae8;
+  color: #333;
+}
+
+/* Variables */
+:root {
+  --eco-verde: #2e7d32;
+  --eco-turquesa: #68c3b7;
+  --eco-turquesa-oscuro: #4caf9a;
+}
+
+/* Navbar */
+header {
+  background-color: #ffffff;
+}
+
+.nav-link {
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: var(--eco-turquesa) !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.dropdown-item:hover {
+  background-color: #eef5e5;
+  color: var(--eco-verde);
+}
+
+/* Hero */
+#inicio {
+  background: linear-gradient(
+    135deg,
+    #f1f8e9 0%,
+    #ffffff 100%
+  );
+}
+
+#inicio h1 {
+  color: var(--eco-verde);
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--eco-turquesa) !important;
+  border-color: var(--eco-turquesa) !important;
+  color: white !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--eco-turquesa-oscuro) !important;
+  border-color: var(--eco-turquesa-oscuro) !important;
+}
+
+/* Productos */
+.product-item {
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-8px);
+}
+
+.product-item figure {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.product-item figure img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.product-item:hover figure img {
+  transform: scale(1.05);
+}
+
+.product-item h3 {
+  margin-top: 15px;
+  color: var(--eco-verde);
+  font-weight: 700;
+}
+
+/* Botón que aparece al hover */
+.product-item .button-area {
+  transition: all 0.3s ease;
+}
+
+/* Secciones */
+section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/* Contacto */
+#contacto .bg-light {
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+#contacto .bg-light:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+#contacto a {
+  color: var(--eco-verde);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+#contacto a:hover {
+  color: var(--eco-turquesa-oscuro);
+}
+
+/* Footer */
+footer {
+  background-color: var(--eco-verde) !important;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  #inicio h1 {
+    font-size: 2.5rem;
+  }
+
+  .product-item figure img {
+    height: 220px;
+  }
+
+  .navbar-nav {
+    padding-top: 15px;
+  }
+}
